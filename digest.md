@@ -1,10 +1,10 @@
 # D2R Bible System Digest
 
-_Snapshot generated: 2026-11-21 11:01:43 · pushed: 2026-11-21 11:01:43 IDT_
+_Snapshot generated: 2026-11-21 11:31:45 · pushed: 2026-11-21 11:31:45 IDT_
 
 **System health**: 🟡 NEEDS ATTENTION
-**Attention (red / warn / stale / overdue)**: H, I, J, K, L, S
-**Fires today**: 113 (full-day 24/7 ideal 262 — the Mac sleeps, so a number below the ideal is EXPECTED and is NOT an underfire; judge health by per-routine staleness, not this ratio)
+**Attention (red / warn / stale / overdue)**: H, I, J, K, L, R, S
+**Fires today**: 118 (full-day 24/7 ideal 262 — the Mac sleeps, so a number below the ideal is EXPECTED and is NOT an underfire; judge health by per-routine staleness, not this ratio)
 
 ## Routines
 
@@ -13,9 +13,10 @@ _`⏰ stale` = interval job overdue vs its own interval; `⏰ overdue` = daily j
 | ID | Status | Schedule | Last Run | Today | Health | Summary |
 |----|--------|----------|----------|-------|--------|---------|
 | I | 🔴 red | daily 09:00 | 2026-08-30 10:34:27 | 0/1 | ⏰ overdue | 29 REGRESSED (2174 passed) · Error: expect(received).toMatch(expected) · e.g. v1 |
-| L | 🔴 red | daily 10:30 | 2026-08-30 10:30:09 | 0/3 | on-schedule | 1 drift(s) detected · items=320 bosses=13 |
-| P | 🟡 warn | every 30min | 2026-11-21 10:31:41 | 22/48 | on-schedule | attention: H, I, K, L, S · 10/14 green · 108 fires today |
-| S | 🟡 warn | every 10min | 2026-11-21 10:52:19 | 66/144 | on-schedule | gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible- |
+| L | 🔴 red | daily 10:30 | 2026-08-30 10:30:09 | 0/3 | ⏰ overdue | 1 drift(s) detected · items=320 bosses=13 |
+| P | 🟡 warn | every 30min | 2026-11-21 11:01:43 | 23/48 | on-schedule | attention: H, I, J, K, L, S · 10/14 green · 113 fires today |
+| R | 🟡 warn | every 2h | 2026-11-21 11:09:25 | 6/12 | on-schedule | 1/7 smoke checks FAILED: field-manual-injects |
+| S | 🟡 warn | every 10min | 2026-11-21 11:22:21 | 69/144 | on-schedule | gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible- |
 | G | 🟢 green | every 6h | 2026-11-21 07:16:35 | 2/4 | on-schedule | 7/7 categories · 312/312 items · sim 3512ms · 0 errors |
 | H | 🟢 green | every 12h | 2026-08-31 03:20:14 | 0/2 | ⏰ stale | 320/320 items click cleanly · 0 fails · 11105ms |
 | J | 🟢 green | daily 10:00 | 2026-08-31 10:00:13 | 0/1 | ⏰ overdue | 4 screenshots captured · 596K logs/J_20260831_100004/01_bosses.png 548K logs/J_2 |
@@ -24,7 +25,6 @@ _`⏰ stale` = interval job overdue vs its own interval; `⏰ overdue` = daily j
 | N | 🟢 green | daily 23:30 | 2026-11-20 23:30:04 | 0/1 | on-schedule | rollup written (16942 bytes, 14 routines) |
 | O | 🟢 green | manual | 2026-05-27 13:13:21 | 0/3 | on-schedule | v42 shipped — command palette + runewords + recently-viewed + TZ countdown |
 | Q | 🟢 green | every 1h | 2026-11-21 10:57:03 | 11/24 | on-schedule | 0 auto-fixes · 0 alerts |
-| R | 🟢 green | every 2h | 2026-11-21 09:08:56 | 5/12 | on-schedule | all 7 smoke checks passed · live widget OK · screenshots saved |
 | T | 🟢 green | 15×/day (A-F LLM proxy) | 2026-11-21 10:15:05 | 7/15 | on-schedule | C fired · severity=yellow · 4267/280 tok |
 
 ## What each routine does
