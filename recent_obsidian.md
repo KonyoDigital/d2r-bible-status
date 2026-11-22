@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2026-11-22 21:51:13 IDT_
+_Updated: 2026-11-22 22:21:14 IDT_
 
 
 ## Routine G
@@ -47,9 +47,9 @@ _Updated: 2026-11-22 21:51:13 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-11-22 20:51:09 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 213 fires today
 - 2026-11-22 21:21:10 · 🟡 warn · attention: H, I, J, K, L, S · 10/14 green · 219 fires today
 - 2026-11-22 21:51:13 · 🟡 warn · attention: H, I, J, K, L, S · 10/14 green · 224 fires today
+- 2026-11-22 22:21:14 · 🟡 warn · attention: H, I, J, K, L, S · 10/14 green · 228 fires today
 
 ## Routine Q
 - 2026-11-22 19:49:31 · 🟢 green · 0 auto-fixes · 0 alerts
@@ -62,6 +62,6 @@ _Updated: 2026-11-22 21:51:13 IDT_
 - 2026-11-22 20:52:21 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-11-22 21:21:29 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
-- 2026-11-22 21:31:30 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
-- 2026-11-22 21:41:30 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-11-22 21:51:31 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-11-22 22:01:31 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-11-22 22:11:32 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
