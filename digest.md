@@ -1,10 +1,10 @@
 # D2R Bible System Digest
 
-_Snapshot generated: 2026-11-30 05:51:12 · pushed: 2026-11-30 05:51:13 IDT_
+_Snapshot generated: 2026-11-30 06:21:15 · pushed: 2026-11-30 06:21:15 IDT_
 
 **System health**: 🟡 NEEDS ATTENTION
 **Attention (red / warn / stale / overdue)**: H, I, K, L, S, T
-**Fires today**: 58 (full-day 24/7 ideal 262 — the Mac sleeps, so a number below the ideal is EXPECTED and is NOT an underfire; judge health by per-routine staleness, not this ratio)
+**Fires today**: 64 (full-day 24/7 ideal 262 — the Mac sleeps, so a number below the ideal is EXPECTED and is NOT an underfire; judge health by per-routine staleness, not this ratio)
 
 ## Routines
 
@@ -14,17 +14,17 @@ _`⏰ stale` = interval job overdue vs its own interval; `⏰ overdue` = daily j
 |----|--------|----------|----------|-------|--------|---------|
 | I | 🔴 red | daily 09:00 | 2026-08-30 10:34:27 | 0/1 | on-schedule | 29 REGRESSED (2174 passed) · Error: expect(received).toMatch(expected) · e.g. v1 |
 | L | 🔴 red | daily 10:30 | 2026-08-30 10:30:09 | 0/3 | on-schedule | 1 drift(s) detected · items=320 bosses=13 |
-| P | 🟡 warn | every 30min | 2026-11-30 05:21:11 | 11/48 | on-schedule | attention: H, I, K, L, S, T · 9/14 green · 53 fires today |
-| S | 🟡 warn | every 10min | 2026-11-30 05:50:45 | 35/144 | on-schedule | gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible- |
+| P | 🟡 warn | every 30min | 2026-11-30 05:51:12 | 12/48 | on-schedule | attention: H, I, K, L, S, T · 9/14 green · 58 fires today |
+| S | 🟡 warn | every 10min | 2026-11-30 06:20:47 | 38/144 | on-schedule | gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible- |
 | T | 🟡 warn | 15×/day (A-F LLM proxy) | 2026-11-30 03:09:06 | 3/15 | on-schedule | fetch failed: HTTP Error 404: Not Found |
-| G | 🟢 green | every 6h | 2026-11-29 16:14:41 | 0/4 | on-schedule | 7/7 categories · 312/312 items · sim 3510ms · 0 errors |
+| G | 🟢 green | every 6h | 2026-11-30 06:14:02 | 1/4 | on-schedule | 7/7 categories · 312/312 items · sim 3506ms · 0 errors |
 | H | 🟢 green | every 12h | 2026-08-31 03:20:14 | 0/2 | ⏰ stale | 320/320 items click cleanly · 0 fails · 11105ms |
 | J | 🟢 green | daily 10:00 | 2026-08-31 10:00:13 | 0/1 | on-schedule | 4 screenshots captured · 596K logs/J_20260831_100004/01_bosses.png 548K logs/J_2 |
 | K | 🟢 green | every 6h | 2026-08-31 08:52:38 | 0/4 | ⏰ stale | load 1192ms · boss 67ms · sim2k 4513ms · best-of-3 |
 | M | 🟢 green | manual | 2026-05-26 22:36:56 | 0 | on-schedule | no patches needed |
 | N | 🟢 green | daily 23:30 | 2026-11-29 23:30:05 | 0/1 | on-schedule | rollup written (17416 bytes, 14 routines) |
 | O | 🟢 green | manual | 2026-05-27 13:13:21 | 0/3 | on-schedule | v42 shipped — command palette + runewords + recently-viewed + TZ countdown |
-| Q | 🟢 green | every 1h | 2026-11-30 05:13:20 | 6/24 | on-schedule | 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (12h since last fire) → kic |
+| Q | 🟢 green | every 1h | 2026-11-30 06:13:20 | 7/24 | on-schedule | 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (13h since last fire) → kic |
 | R | 🟢 green | every 2h | 2026-11-30 05:26:43 | 3/12 | on-schedule | all 7 smoke checks passed · live widget OK · screenshots saved |
 
 ## What each routine does
