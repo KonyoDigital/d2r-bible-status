@@ -1,12 +1,12 @@
 # Recent Routine History
 
-_Updated: 2026-12-01 17:55:40 IDT_
+_Updated: 2026-12-01 18:25:44 IDT_
 
 
 ## Routine G
-- 2026-12-01 00:16:19 · 🟢 green · 7/7 categories · 312/312 items · sim 3519ms · 0 errors
 - 2026-12-01 06:16:58 · 🟢 green · 7/7 categories · 312/312 items · sim 3511ms · 0 errors
 - 2026-12-01 12:17:47 · 🟢 green · 7/7 categories · 312/312 items · sim 3538ms · 0 errors
+- 2026-12-01 18:18:43 · 🟢 green · 7/7 categories · 312/312 items · sim 3514ms · 0 errors
 
 ## Routine H
 - 2026-08-30 03:05:20 · 🟢 green · 320/320 items click cleanly · 0 fails · 9196ms
@@ -47,14 +47,14 @@ _Updated: 2026-12-01 17:55:40 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-12-01 16:55:32 · 🟡 warn · attention: H, I, J, K, L, S · 10/14 green · 172 fires today
 - 2026-12-01 17:25:37 · 🟡 warn · attention: H, I, J, K, L, S · 10/14 green · 177 fires today
 - 2026-12-01 17:55:40 · 🟡 warn · attention: H, I, J, K, L, S · 10/14 green · 182 fires today
+- 2026-12-01 18:25:44 · 🟡 warn · attention: H, I, J, K, L, S, T · 10/14 green · 188 fires today
 
 ## Routine Q
-- 2026-12-01 15:15:29 · 🟢 green · 0 auto-fixes · 0 alerts
 - 2026-12-01 16:15:30 · 🟢 green · 0 auto-fixes · 0 alerts
 - 2026-12-01 17:15:31 · 🟢 green · 0 auto-fixes · 0 alerts
+- 2026-12-01 18:15:38 · 🟢 green · 0 auto-fixes · 0 alerts
 
 ## Routine R
 - 2026-12-01 13:32:16 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
@@ -62,6 +62,6 @@ _Updated: 2026-12-01 17:55:40 IDT_
 - 2026-12-01 17:32:56 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-12-01 17:30:49 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
-- 2026-12-01 17:40:52 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
-- 2026-12-01 17:50:54 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-01 18:00:57 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-01 18:10:59 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-01 18:21:03 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
