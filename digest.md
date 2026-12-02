@@ -1,10 +1,10 @@
 # D2R Bible System Digest
 
-_Snapshot generated: 2026-12-02 02:26:21 · pushed: 2026-12-02 02:26:21 IDT_
+_Snapshot generated: 2026-12-02 02:56:24 · pushed: 2026-12-02 02:56:24 IDT_
 
 **System health**: 🟡 NEEDS ATTENTION
 **Attention (red / warn / stale / overdue)**: H, I, K, L, S
-**Fires today**: 26 (full-day 24/7 ideal 262 — the Mac sleeps, so a number below the ideal is EXPECTED and is NOT an underfire; judge health by per-routine staleness, not this ratio)
+**Fires today**: 30 (full-day 24/7 ideal 262 — the Mac sleeps, so a number below the ideal is EXPECTED and is NOT an underfire; judge health by per-routine staleness, not this ratio)
 
 ## Routines
 
@@ -14,8 +14,8 @@ _`⏰ stale` = interval job overdue vs its own interval; `⏰ overdue` = daily j
 |----|--------|----------|----------|-------|--------|---------|
 | I | 🔴 red | daily 09:00 | 2026-08-30 10:34:27 | 0/1 | on-schedule | 29 REGRESSED (2174 passed) · Error: expect(received).toMatch(expected) · e.g. v1 |
 | L | 🔴 red | daily 10:30 | 2026-08-30 10:30:09 | 0/3 | on-schedule | 1 drift(s) detected · items=320 bosses=13 |
-| P | 🟡 warn | every 30min | 2026-12-02 01:56:19 | 4/48 | on-schedule | attention: H, I, K, L, S · 10/14 green · 21 fires today |
-| S | 🟡 warn | every 10min | 2026-12-02 02:22:18 | 15/144 | on-schedule | gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible- |
+| P | 🟡 warn | every 30min | 2026-12-02 02:26:21 | 5/48 | on-schedule | attention: H, I, K, L, S · 10/14 green · 26 fires today |
+| S | 🟡 warn | every 10min | 2026-12-02 02:52:26 | 18/144 | on-schedule | gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible- |
 | G | 🟢 green | every 6h | 2026-12-02 00:20:13 | 1/4 | on-schedule | 7/7 categories · 312/312 items · sim 3667ms · 0 errors |
 | H | 🟢 green | every 12h | 2026-08-31 03:20:14 | 0/2 | ⏰ stale | 320/320 items click cleanly · 0 fails · 11105ms |
 | J | 🟢 green | daily 10:00 | 2026-08-31 10:00:13 | 0/1 | on-schedule | 4 screenshots captured · 596K logs/J_20260831_100004/01_bosses.png 548K logs/J_2 |
