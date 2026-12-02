@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2026-12-02 08:26:44 IDT_
+_Updated: 2026-12-02 08:56:45 IDT_
 
 
 ## Routine G
@@ -47,9 +47,9 @@ _Updated: 2026-12-02 08:26:44 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-12-02 07:26:41 · 🟡 warn · attention: H, I, K, L, S · 10/14 green · 76 fires today
 - 2026-12-02 07:56:42 · 🟡 warn · attention: H, I, K, L, S · 10/14 green · 81 fires today
 - 2026-12-02 08:26:44 · 🟡 warn · attention: H, I, K, L, S · 10/14 green · 86 fires today
+- 2026-12-02 08:56:45 · 🟡 warn · attention: H, I, K, L, S · 10/14 green · 90 fires today
 
 ## Routine Q
 - 2026-12-02 06:16:05 · 🟢 green · 0 auto-fixes · 0 alerts
@@ -62,6 +62,6 @@ _Updated: 2026-12-02 08:26:44 IDT_
 - 2026-12-02 07:34:41 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-12-02 08:02:57 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
-- 2026-12-02 08:12:58 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
-- 2026-12-02 08:22:58 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-02 08:32:59 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-02 08:42:59 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-02 08:53:02 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
