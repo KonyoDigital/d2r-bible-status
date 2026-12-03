@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2026-12-03 16:30:24 IDT_
+_Updated: 2026-12-03 17:00:27 IDT_
 
 
 ## Routine G
@@ -47,9 +47,9 @@ _Updated: 2026-12-03 16:30:24 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-12-03 15:30:17 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 156 fires today
 - 2026-12-03 16:00:21 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 161 fires today
 - 2026-12-03 16:30:23 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 166 fires today
+- 2026-12-03 17:00:27 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 170 fires today
 
 ## Routine Q
 - 2026-12-03 14:17:01 · 🟢 green · 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (13h since last fire) → kickstarted
@@ -62,6 +62,6 @@ _Updated: 2026-12-03 16:30:24 IDT_
 - 2026-12-03 15:42:04 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-12-03 16:09:30 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
-- 2026-12-03 16:19:31 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
-- 2026-12-03 16:29:34 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-03 16:39:35 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-03 16:49:36 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-03 16:59:38 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
