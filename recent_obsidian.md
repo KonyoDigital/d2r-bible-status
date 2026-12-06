@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2026-12-06 12:35:52 IDT_
+_Updated: 2026-12-06 13:05:55 IDT_
 
 
 ## Routine G
@@ -47,9 +47,9 @@ _Updated: 2026-12-06 12:35:52 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-12-06 11:35:44 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 119 fires today
 - 2026-12-06 12:05:48 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 124 fires today
 - 2026-12-06 12:35:52 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 130 fires today
+- 2026-12-06 13:05:55 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 134 fires today
 
 ## Routine Q
 - 2026-12-06 10:19:44 · 🟢 green · 0 auto-fixes · 0 alerts
@@ -62,6 +62,6 @@ _Updated: 2026-12-06 12:35:52 IDT_
 - 2026-12-06 11:52:14 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-12-06 12:09:32 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
-- 2026-12-06 12:19:34 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
-- 2026-12-06 12:29:35 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-06 12:39:39 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-06 12:49:40 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-06 12:59:40 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
