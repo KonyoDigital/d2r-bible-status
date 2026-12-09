@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2026-12-09 13:57:04 IDT_
+_Updated: 2026-12-09 14:27:06 IDT_
 
 
 ## Routine G
@@ -47,9 +47,9 @@ _Updated: 2026-12-09 13:57:04 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-12-09 12:57:01 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 130 fires today
 - 2026-12-09 13:27:03 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 134 fires today
 - 2026-12-09 13:57:04 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 142 fires today
+- 2026-12-09 14:27:06 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 147 fires today
 
 ## Routine Q
 - 2026-12-09 11:54:40 · 🟢 green · 0 auto-fixes · 0 alerts
@@ -57,11 +57,11 @@ _Updated: 2026-12-09 13:57:04 IDT_
 - 2026-12-09 13:54:41 · 🟢 green · 0 auto-fixes · 0 alerts
 
 ## Routine R
-- 2026-12-09 07:58:14 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 - 2026-12-09 09:58:31 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 - 2026-12-09 11:58:42 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
+- 2026-12-09 13:58:56 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-12-09 13:27:28 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
-- 2026-12-09 13:37:29 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
-- 2026-12-09 13:47:29 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-09 13:57:30 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-09 14:07:30 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
+- 2026-12-09 14:17:31 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: HTTP 403: Sorry. Your acc
