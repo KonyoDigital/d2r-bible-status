@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2026-12-12 23:02:26 IDT_
+_Updated: 2026-12-12 23:32:28 IDT_
 
 
 ## Routine G
@@ -37,9 +37,9 @@ _Updated: 2026-12-12 23:02:26 IDT_
 - 2026-05-26 22:36:56 · 🟢 green · no patches needed
 
 ## Routine N
-- 2026-12-09 23:30:02 · 🟢 green · rollup written (16837 bytes, 14 routines)
 - 2026-12-10 23:30:05 · 🟢 green · rollup written (16942 bytes, 14 routines)
 - 2026-12-11 23:30:01 · 🟢 green · rollup written (17000 bytes, 14 routines)
+- 2026-12-12 23:30:04 · 🟢 green · rollup written (16741 bytes, 14 routines)
 
 ## Routine O
 - 2026-05-27 01:14:04 · 🟢 green · shipped konyo_d2r_bible_v40.html -> FINAL.html
@@ -47,9 +47,9 @@ _Updated: 2026-12-12 23:02:26 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-12-12 22:02:21 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 224 fires today
 - 2026-12-12 22:32:24 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 229 fires today
 - 2026-12-12 23:02:26 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 234 fires today
+- 2026-12-12 23:32:28 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 239 fires today
 
 ## Routine Q
 - 2026-12-12 20:55:21 · 🟢 green · 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (21h since last fire) → kickstarted
@@ -62,6 +62,6 @@ _Updated: 2026-12-12 23:02:26 IDT_
 - 2026-12-12 22:08:54 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-12-12 22:35:34 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-12 22:45:35 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-12 22:55:36 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-12 23:05:37 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-12 23:15:38 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-12 23:25:39 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
