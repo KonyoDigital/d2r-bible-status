@@ -1,10 +1,10 @@
 # D2R Bible System Digest
 
-_Snapshot generated: 2026-12-12 21:32:19 · pushed: 2026-12-12 21:32:19 IDT_
+_Snapshot generated: 2026-12-12 22:02:21 · pushed: 2026-12-12 22:02:21 IDT_
 
 **System health**: 🟡 NEEDS ATTENTION
-**Attention (red / warn / stale / overdue)**: G, H, I, J, K, L
-**Fires today**: 217 (full-day 24/7 ideal 262 — the Mac sleeps, so a number below the ideal is EXPECTED and is NOT an underfire; judge health by per-routine staleness, not this ratio)
+**Attention (red / warn / stale / overdue)**: H, I, J, K, L, T
+**Fires today**: 224 (full-day 24/7 ideal 262 — the Mac sleeps, so a number below the ideal is EXPECTED and is NOT an underfire; judge health by per-routine staleness, not this ratio)
 
 ## Routines
 
@@ -14,18 +14,18 @@ _`⏰ stale` = interval job overdue vs its own interval; `⏰ overdue` = daily j
 |----|--------|----------|----------|-------|--------|---------|
 | I | 🔴 red | daily 09:00 | 2026-08-30 10:34:27 | 0/1 | ⏰ overdue | 29 REGRESSED (2174 passed) · Error: expect(received).toMatch(expected) · e.g. v1 |
 | L | 🔴 red | daily 10:30 | 2026-08-30 10:30:09 | 0/3 | ⏰ overdue | 1 drift(s) detected · items=320 bosses=13 |
-| P | 🟡 warn | every 30min | 2026-12-12 21:02:16 | 43/48 | on-schedule | attention: G, H, I, J, K, L · 11/14 green · 213 fires today |
-| G | 🟢 green | every 6h | 2026-12-11 23:06:09 | 0/4 | ⏰ stale | 7/7 categories · 312/312 items · sim 3591ms · 0 errors |
+| P | 🟡 warn | every 30min | 2026-12-12 21:32:19 | 44/48 | on-schedule | attention: G, H, I, J, K, L · 11/14 green · 217 fires today |
+| T | 🟡 warn | 15×/day (A-F LLM proxy) | 2026-12-12 21:54:57 | 14/15 | on-schedule | D fired · severity=red · 4362/106 tok |
+| G | 🟢 green | every 6h | 2026-12-12 21:55:54 | 1/4 | on-schedule | 7/7 categories · 312/312 items · sim 3509ms · 0 errors |
 | H | 🟢 green | every 12h | 2026-08-31 03:20:14 | 0/2 | ⏰ stale | 320/320 items click cleanly · 0 fails · 11105ms |
 | J | 🟢 green | daily 10:00 | 2026-08-31 10:00:13 | 0/1 | ⏰ overdue | 4 screenshots captured · 596K logs/J_20260831_100004/01_bosses.png 548K logs/J_2 |
 | K | 🟢 green | every 6h | 2026-08-31 08:52:38 | 0/4 | ⏰ stale | load 1192ms · boss 67ms · sim2k 4513ms · best-of-3 |
 | M | 🟢 green | manual | 2026-05-26 22:36:56 | 0 | on-schedule | no patches needed |
 | N | 🟢 green | daily 23:30 | 2026-12-11 23:30:01 | 0/1 | on-schedule | rollup written (17000 bytes, 14 routines) |
 | O | 🟢 green | manual | 2026-05-27 13:13:21 | 0/3 | on-schedule | v42 shipped — command palette + runewords + recently-viewed + TZ countdown |
-| Q | 🟢 green | every 1h | 2026-12-12 20:55:21 | 21/24 | on-schedule | 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (21h since last fire) → kic |
+| Q | 🟢 green | every 1h | 2026-12-12 21:55:21 | 22/24 | on-schedule | 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (22h since last fire) → kic |
 | R | 🟢 green | every 2h | 2026-12-12 20:08:43 | 11/12 | on-schedule | all 7 smoke checks passed · live widget OK · screenshots saved |
-| S | 🟢 green | every 10min | 2026-12-12 21:25:26 | 129/144 | on-schedule | polled issue #1 · processed 0 new comments · cursor (none) |
-| T | 🟢 green | 15×/day (A-F LLM proxy) | 2026-12-12 21:00:10 | 13/15 | on-schedule | B-PM fired · severity=yellow · 4243/225 tok |
+| S | 🟢 green | every 10min | 2026-12-12 21:55:29 | 132/144 | on-schedule | polled issue #1 · processed 0 new comments · cursor (none) |
 
 ## What each routine does
 
