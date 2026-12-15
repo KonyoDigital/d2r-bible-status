@@ -1,10 +1,10 @@
 # D2R Bible System Digest
 
-_Snapshot generated: 2026-12-15 03:37:04 · pushed: 2026-12-15 03:37:04 IDT_
+_Snapshot generated: 2026-12-15 04:07:07 · pushed: 2026-12-15 04:07:07 IDT_
 
 **System health**: 🟡 NEEDS ATTENTION
 **Attention (red / warn / stale / overdue)**: H, I, K, L, R, T
-**Fires today**: 36 (full-day 24/7 ideal 262 — the Mac sleeps, so a number below the ideal is EXPECTED and is NOT an underfire; judge health by per-routine staleness, not this ratio)
+**Fires today**: 41 (full-day 24/7 ideal 262 — the Mac sleeps, so a number below the ideal is EXPECTED and is NOT an underfire; judge health by per-routine staleness, not this ratio)
 
 ## Routines
 
@@ -14,7 +14,7 @@ _`⏰ stale` = interval job overdue vs its own interval; `⏰ overdue` = daily j
 |----|--------|----------|----------|-------|--------|---------|
 | I | 🔴 red | daily 09:00 | 2026-08-30 10:34:27 | 0/1 | on-schedule | 29 REGRESSED (2174 passed) · Error: expect(received).toMatch(expected) · e.g. v1 |
 | L | 🔴 red | daily 10:30 | 2026-08-30 10:30:09 | 0/3 | on-schedule | 1 drift(s) detected · items=320 bosses=13 |
-| P | 🟡 warn | every 30min | 2026-12-15 03:07:01 | 7/48 | on-schedule | attention: H, I, K, L, R, T · 9/14 green · 32 fires today |
+| P | 🟡 warn | every 30min | 2026-12-15 03:37:04 | 8/48 | on-schedule | attention: H, I, K, L, R, T · 9/14 green · 36 fires today |
 | R | 🟡 warn | every 2h | 2026-12-15 02:16:13 | 2/12 | on-schedule | 1/4 smoke checks FAILED: widget-present |
 | T | 🟡 warn | 15×/day (A-F LLM proxy) | 2026-12-15 01:56:09 | 2/15 | on-schedule | A fired · severity=red · 4667/268 tok |
 | G | 🟢 green | every 6h | 2026-12-14 09:58:31 | 0/4 | on-schedule | 7/7 categories · 312/312 items · sim 3522ms · 0 errors |
@@ -24,8 +24,8 @@ _`⏰ stale` = interval job overdue vs its own interval; `⏰ overdue` = daily j
 | M | 🟢 green | manual | 2026-05-26 22:36:56 | 0 | on-schedule | no patches needed |
 | N | 🟢 green | daily 23:30 | 2026-12-14 23:30:04 | 0/1 | on-schedule | rollup written (16970 bytes, 14 routines) |
 | O | 🟢 green | manual | 2026-05-27 13:13:21 | 0/3 | on-schedule | v42 shipped — command palette + runewords + recently-viewed + TZ countdown |
-| Q | 🟢 green | every 1h | 2026-12-15 02:55:38 | 3/24 | on-schedule | 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (16h since last fire) → kic |
-| S | 🟢 green | every 10min | 2026-12-15 03:34:03 | 22/144 | on-schedule | polled issue #1 · processed 0 new comments · cursor (none) |
+| Q | 🟢 green | every 1h | 2026-12-15 03:55:39 | 4/24 | on-schedule | 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (17h since last fire) → kic |
+| S | 🟢 green | every 10min | 2026-12-15 04:04:07 | 25/144 | on-schedule | polled issue #1 · processed 0 new comments · cursor (none) |
 
 ## What each routine does
 
