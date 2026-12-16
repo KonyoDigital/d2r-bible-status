@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2026-12-16 23:11:07 IDT_
+_Updated: 2026-12-16 23:41:10 IDT_
 
 
 ## Routine G
@@ -37,9 +37,9 @@ _Updated: 2026-12-16 23:11:07 IDT_
 - 2026-05-26 22:36:56 · 🟢 green · no patches needed
 
 ## Routine N
-- 2026-12-13 23:30:03 · 🟢 green · rollup written (17014 bytes, 14 routines)
 - 2026-12-14 23:30:04 · 🟢 green · rollup written (16970 bytes, 14 routines)
 - 2026-12-15 23:30:05 · 🟢 green · rollup written (16788 bytes, 14 routines)
+- 2026-12-16 23:30:05 · 🟢 green · rollup written (17072 bytes, 14 routines)
 
 ## Routine O
 - 2026-05-27 01:14:04 · 🟢 green · shipped konyo_d2r_bible_v40.html -> FINAL.html
@@ -47,9 +47,9 @@ _Updated: 2026-12-16 23:11:07 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-12-16 22:11:02 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 225 fires today
 - 2026-12-16 22:41:05 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 230 fires today
 - 2026-12-16 23:11:07 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 236 fires today
+- 2026-12-16 23:41:10 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 241 fires today
 
 ## Routine Q
 - 2026-12-16 20:55:56 · 🟢 green · 0 auto-fixes · 0 alerts
@@ -62,6 +62,6 @@ _Updated: 2026-12-16 23:11:07 IDT_
 - 2026-12-16 22:20:32 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-12-16 22:50:29 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-16 23:00:30 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-16 23:10:32 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-16 23:20:33 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-16 23:30:34 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-16 23:40:35 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
