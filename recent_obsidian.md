@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2026-12-20 18:26:18 IDT_
+_Updated: 2026-12-20 18:56:21 IDT_
 
 
 ## Routine G
@@ -47,9 +47,9 @@ _Updated: 2026-12-20 18:26:18 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-12-20 17:26:14 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 177 fires today
 - 2026-12-20 17:56:16 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 181 fires today
 - 2026-12-20 18:26:18 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 186 fires today
+- 2026-12-20 18:56:21 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 191 fires today
 
 ## Routine Q
 - 2026-12-20 16:03:19 · 🟢 green · 0 auto-fixes · 0 alerts
@@ -57,11 +57,11 @@ _Updated: 2026-12-20 18:26:18 IDT_
 - 2026-12-20 18:03:20 · 🟢 green · 0 auto-fixes · 0 alerts
 
 ## Routine R
-- 2026-12-20 12:36:30 · 🟡 warn · 1/7 smoke checks FAILED: field-manual-injects
 - 2026-12-20 14:36:42 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 - 2026-12-20 16:36:53 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
+- 2026-12-20 18:37:03 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-12-20 17:58:43 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-20 18:08:45 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-20 18:18:46 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-20 18:28:47 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-20 18:38:48 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-20 18:48:49 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
