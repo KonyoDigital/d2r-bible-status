@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2026-12-23 03:01:47 IDT_
+_Updated: 2026-12-23 03:31:50 IDT_
 
 
 ## Routine G
@@ -47,14 +47,14 @@ _Updated: 2026-12-23 03:01:47 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-12-23 02:01:42 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 19 fires today
 - 2026-12-23 02:31:45 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 27 fires today
 - 2026-12-23 03:01:47 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 32 fires today
+- 2026-12-23 03:31:50 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 37 fires today
 
 ## Routine Q
-- 2026-12-23 00:03:49 · 🟢 green · 0 auto-fixes · 0 alerts
 - 2026-12-23 01:03:50 · 🟢 green · 0 auto-fixes · 0 alerts
 - 2026-12-23 02:03:50 · 🟢 green · 0 auto-fixes · 0 alerts
+- 2026-12-23 03:03:51 · 🟢 green · 0 auto-fixes · 0 alerts
 
 ## Routine R
 - 2026-12-22 22:42:43 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
@@ -62,6 +62,6 @@ _Updated: 2026-12-23 03:01:47 IDT_
 - 2026-12-23 02:43:05 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-12-23 02:36:30 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-23 02:46:31 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-23 02:56:32 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-23 03:06:35 · 🟡 warn · fetch failed: /opt/homebrew/bin/gh api repos/KonyoDigital/d2r-bible-status/issues/1/comments --paginate: gh: No server is currently available to service y
+- 2026-12-23 03:16:36 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-23 03:26:38 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
