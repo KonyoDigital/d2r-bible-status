@@ -1,12 +1,12 @@
 # Recent Routine History
 
-_Updated: 2026-12-27 07:42:38 IDT_
+_Updated: 2026-12-27 08:12:40 IDT_
 
 
 ## Routine G
-- 2026-12-25 21:05:27 · 🟢 green · 7/7 categories · 312/312 items · sim 3513ms · 0 errors
 - 2026-12-26 03:06:35 · 🟢 green · 7/7 categories · 312/312 items · sim 3539ms · 0 errors
 - 2026-12-26 15:07:29 · 🟢 green · 7/7 categories · 312/312 items · sim 3520ms · 0 errors
+- 2026-12-27 08:05:48 · 🟢 green · 7/7 categories · 312/312 items · sim 3508ms · 0 errors
 
 ## Routine H
 - 2026-08-30 03:05:20 · 🟢 green · 320/320 items click cleanly · 0 fails · 9196ms
@@ -47,14 +47,14 @@ _Updated: 2026-12-27 07:42:38 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-12-27 06:42:33 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 67 fires today
 - 2026-12-27 07:12:36 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 73 fires today
 - 2026-12-27 07:42:38 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 77 fires today
+- 2026-12-27 08:12:40 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 85 fires today
 
 ## Routine Q
-- 2026-12-27 05:04:58 · 🟢 green · 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (13h since last fire) → kickstarted
 - 2026-12-27 06:04:58 · 🟢 green · 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (14h since last fire) → kickstarted
 - 2026-12-27 07:04:59 · 🟢 green · 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (15h since last fire) → kickstarted
+- 2026-12-27 08:05:00 · 🟢 green · 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (16h since last fire) → kickstarted
 
 ## Routine R
 - 2026-12-27 02:57:42 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
@@ -62,6 +62,6 @@ _Updated: 2026-12-27 07:42:38 IDT_
 - 2026-12-27 06:58:06 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-12-27 07:21:29 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-27 07:31:30 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-27 07:41:31 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-27 07:51:33 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-27 08:01:34 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-27 08:11:35 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
