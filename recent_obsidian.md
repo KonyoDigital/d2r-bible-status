@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2026-12-27 08:42:43 IDT_
+_Updated: 2026-12-27 09:12:45 IDT_
 
 
 ## Routine G
@@ -47,21 +47,21 @@ _Updated: 2026-12-27 08:42:43 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-12-27 07:42:38 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 77 fires today
 - 2026-12-27 08:12:40 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 85 fires today
 - 2026-12-27 08:42:43 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 89 fires today
+- 2026-12-27 09:12:45 · 🟡 warn · attention: H, I, K, L · 11/14 green · 96 fires today
 
 ## Routine Q
-- 2026-12-27 06:04:58 · 🟢 green · 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (14h since last fire) → kickstarted
 - 2026-12-27 07:04:59 · 🟢 green · 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (15h since last fire) → kickstarted
 - 2026-12-27 08:05:00 · 🟢 green · 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (16h since last fire) → kickstarted
+- 2026-12-27 09:05:01 · 🟢 green · 0 auto-fixes · 0 alerts
 
 ## Routine R
-- 2026-12-27 02:57:42 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 - 2026-12-27 04:57:53 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 - 2026-12-27 06:58:06 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
+- 2026-12-27 08:58:17 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-12-27 08:21:37 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-27 08:31:38 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-27 08:41:39 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-27 08:51:40 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-27 09:01:42 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-27 09:11:43 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
