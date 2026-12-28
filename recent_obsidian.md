@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2026-12-28 20:46:14 IDT_
+_Updated: 2026-12-28 21:16:18 IDT_
 
 
 ## Routine G
@@ -47,21 +47,21 @@ _Updated: 2026-12-28 20:46:14 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-12-28 19:46:09 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 199 fires today
 - 2026-12-28 20:16:11 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 206 fires today
 - 2026-12-28 20:46:14 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 210 fires today
+- 2026-12-28 21:16:18 · 🟡 warn · attention: H, I, J, K, L · 11/14 green · 217 fires today
 
 ## Routine Q
-- 2026-12-28 18:05:20 · 🟢 green · 0 auto-fixes · 0 alerts
 - 2026-12-28 19:05:21 · 🟢 green · 0 auto-fixes · 0 alerts
 - 2026-12-28 20:05:21 · 🟢 green · 0 auto-fixes · 0 alerts
+- 2026-12-28 21:05:21 · 🟢 green · 0 auto-fixes · 0 alerts
 
 ## Routine R
-- 2026-12-28 15:01:24 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 - 2026-12-28 17:01:43 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 - 2026-12-28 19:01:54 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
+- 2026-12-28 21:02:06 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-12-28 20:16:41 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-28 20:26:42 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-28 20:36:42 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: error connecting to api.g
+- 2026-12-28 20:46:44 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-28 20:56:50 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-28 21:06:51 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
