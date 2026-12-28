@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2026-12-28 20:16:11 IDT_
+_Updated: 2026-12-28 20:46:14 IDT_
 
 
 ## Routine G
@@ -47,9 +47,9 @@ _Updated: 2026-12-28 20:16:11 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-12-28 19:16:05 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 195 fires today
 - 2026-12-28 19:46:09 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 199 fires today
 - 2026-12-28 20:16:11 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 206 fires today
+- 2026-12-28 20:46:14 · 🟡 warn · attention: H, I, J, K, L, S, T · 9/14 green · 210 fires today
 
 ## Routine Q
 - 2026-12-28 18:05:20 · 🟢 green · 0 auto-fixes · 0 alerts
@@ -62,6 +62,6 @@ _Updated: 2026-12-28 20:16:11 IDT_
 - 2026-12-28 19:01:54 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-12-28 19:46:34 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-28 19:56:35 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-28 20:06:39 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-28 20:16:41 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-28 20:26:42 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-28 20:36:42 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: error connecting to api.g
