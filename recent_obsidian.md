@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2026-12-30 22:56:10 IDT_
+_Updated: 2026-12-31 00:29:46 IDT_
 
 
 ## Routine G
@@ -37,9 +37,9 @@ _Updated: 2026-12-30 22:56:10 IDT_
 - 2026-05-26 22:36:56 · 🟢 green · no patches needed
 
 ## Routine N
-- 2026-12-27 23:30:05 · 🟢 green · rollup written (16849 bytes, 14 routines)
 - 2026-12-28 23:30:04 · 🟢 green · rollup written (16862 bytes, 14 routines)
 - 2026-12-29 23:30:04 · 🟢 green · rollup written (17044 bytes, 14 routines)
+- 2026-12-31 00:00:16 · 🟢 green · rollup written (16696 bytes, 14 routines)
 
 ## Routine O
 - 2026-05-27 01:14:04 · 🟢 green · shipped konyo_d2r_bible_v40.html -> FINAL.html
@@ -47,9 +47,9 @@ _Updated: 2026-12-30 22:56:10 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2026-12-30 21:56:05 · 🟡 warn · attention: H, I, J, K, L · 11/14 green · 222 fires today
 - 2026-12-30 22:26:07 · 🟡 warn · attention: H, I, J, K, L · 11/14 green · 226 fires today
 - 2026-12-30 22:56:10 · 🟡 warn · attention: H, I, J, K, L · 11/14 green · 232 fires today
+- 2026-12-31 00:29:46 · 🟡 warn · attention: H, I, K, L · 11/14 green · 4 fires today
 
 ## Routine Q
 - 2026-12-30 20:52:02 · 🟢 green · 0 auto-fixes · 0 alerts
@@ -62,6 +62,6 @@ _Updated: 2026-12-30 22:56:10 IDT_
 - 2026-12-30 22:56:06 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2026-12-30 22:27:05 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-30 22:37:06 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2026-12-30 22:47:07 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-31 00:00:16 · 🟡 warn · gh CLI not ready: /opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100: error connecting to api.g
+- 2026-12-31 00:10:45 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2026-12-31 00:20:46 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
