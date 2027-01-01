@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2027-01-01 23:22:14 IDT_
+_Updated: 2027-01-01 23:52:16 IDT_
 
 
 ## Routine G
@@ -37,9 +37,9 @@ _Updated: 2027-01-01 23:22:14 IDT_
 - 2026-05-26 22:36:56 · 🟢 green · no patches needed
 
 ## Routine N
-- 2026-12-29 23:30:04 · 🟢 green · rollup written (17044 bytes, 14 routines)
 - 2026-12-31 00:00:16 · 🟢 green · rollup written (16696 bytes, 14 routines)
 - 2026-12-31 23:30:01 · 🟢 green · rollup written (17148 bytes, 14 routines)
+- 2027-01-01 23:30:05 · 🟢 green · rollup written (16997 bytes, 14 routines)
 
 ## Routine O
 - 2026-05-27 01:14:04 · 🟢 green · shipped konyo_d2r_bible_v40.html -> FINAL.html
@@ -47,14 +47,14 @@ _Updated: 2027-01-01 23:22:14 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2027-01-01 22:22:09 · 🟡 warn · attention: H, I, J, K, L · 11/14 green · 198 fires today
 - 2027-01-01 22:52:11 · 🟡 warn · attention: H, I, J, K, L · 11/14 green · 204 fires today
 - 2027-01-01 23:22:14 · 🟡 warn · attention: H, I, J, K, L · 11/14 green · 208 fires today
+- 2027-01-01 23:52:16 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 216 fires today
 
 ## Routine Q
-- 2027-01-01 20:51:09 · 🟢 green · 0 auto-fixes · 0 alerts
 - 2027-01-01 21:51:10 · 🟢 green · 0 auto-fixes · 0 alerts
 - 2027-01-01 22:51:10 · 🟢 green · 0 auto-fixes · 0 alerts
+- 2027-01-01 23:51:11 · 🟢 green · 0 auto-fixes · 0 alerts
 
 ## Routine R
 - 2027-01-01 18:51:17 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
@@ -62,6 +62,6 @@ _Updated: 2027-01-01 23:22:14 IDT_
 - 2027-01-01 22:51:38 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2027-01-01 23:01:40 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2027-01-01 23:11:41 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2027-01-01 23:21:42 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2027-01-01 23:31:43 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2027-01-01 23:41:44 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2027-01-01 23:51:45 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
