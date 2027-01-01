@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2027-01-01 19:21:53 IDT_
+_Updated: 2027-01-01 19:51:56 IDT_
 
 
 ## Routine G
@@ -47,14 +47,14 @@ _Updated: 2027-01-01 19:21:53 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2027-01-01 18:21:48 · 🟡 warn · attention: H, I, J, K, L, Q, T · 9/14 green · 158 fires today
 - 2027-01-01 18:51:50 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 164 fires today
 - 2027-01-01 19:21:53 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 168 fires today
+- 2027-01-01 19:51:56 · 🟡 warn · attention: H, I, J, K, L, T · 10/14 green · 173 fires today
 
 ## Routine Q
-- 2027-01-01 13:56:07 · 🟢 green · 0 auto-fixes · 0 alerts
 - 2027-01-01 17:34:13 · 🟡 warn · 🟡 routine_status.json stale (179min) — Routine P may be broken · 4 auto-fixes · 1 alerts · fixed: [FIXED] G was stale (12h since last fire) → kickstarted, [FIXED] P was stale (2h since last fire) → kickstarted...
 - 2027-01-01 18:51:07 · 🟢 green · 2 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (13h since last fire) → kickstarted, [FIXED] R was stale (4h since last fire) → kickstarted
+- 2027-01-01 19:51:09 · 🟢 green · 1 auto-fixes · 0 alerts · fixed: [FIXED] G was stale (14h since last fire) → kickstarted
 
 ## Routine R
 - 2027-01-01 12:07:02 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
@@ -62,6 +62,6 @@ _Updated: 2027-01-01 19:21:53 IDT_
 - 2027-01-01 18:51:17 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2027-01-01 19:01:14 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2027-01-01 19:11:15 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2027-01-01 19:21:16 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2027-01-01 19:31:18 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2027-01-01 19:41:19 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2027-01-01 19:51:20 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
