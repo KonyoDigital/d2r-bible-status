@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2027-01-02 01:22:25 IDT_
+_Updated: 2027-01-02 01:52:28 IDT_
 
 
 ## Routine G
@@ -47,14 +47,14 @@ _Updated: 2027-01-02 01:22:25 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2027-01-02 00:22:19 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 3 fires today
 - 2027-01-02 00:52:22 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 9 fires today
 - 2027-01-02 01:22:25 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 13 fires today
+- 2027-01-02 01:52:28 · 🟡 warn · attention: H, I, K, L, S, T · 9/14 green · 18 fires today
 
 ## Routine Q
-- 2027-01-01 22:51:10 · 🟢 green · 0 auto-fixes · 0 alerts
 - 2027-01-01 23:51:11 · 🟢 green · 0 auto-fixes · 0 alerts
 - 2027-01-02 00:51:12 · 🟢 green · 0 auto-fixes · 0 alerts
+- 2027-01-02 01:51:12 · 🟢 green · 0 auto-fixes · 0 alerts
 
 ## Routine R
 - 2027-01-01 20:51:28 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
@@ -62,6 +62,6 @@ _Updated: 2027-01-02 01:22:25 IDT_
 - 2027-01-02 00:51:51 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2027-01-02 01:01:54 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
-- 2027-01-02 01:11:56 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
 - 2027-01-02 01:21:57 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2027-01-02 01:31:58 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
+- 2027-01-02 01:42:28 · 🟡 warn · gh CLI not ready: Command '/opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100' timed out after
