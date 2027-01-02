@@ -1,6 +1,6 @@
 # Recent Routine History
 
-_Updated: 2027-01-02 02:22:58 IDT_
+_Updated: 2027-01-02 02:53:29 IDT_
 
 
 ## Routine G
@@ -47,21 +47,21 @@ _Updated: 2027-01-02 02:22:58 IDT_
 - 2026-05-27 13:13:21 · 🟢 green · v42 shipped — command palette + runewords + recently-viewed + TZ countdown
 
 ## Routine P
-- 2027-01-02 01:22:25 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 13 fires today
 - 2027-01-02 01:52:28 · 🟡 warn · attention: H, I, K, L, S, T · 9/14 green · 18 fires today
 - 2027-01-02 02:22:58 · 🟡 warn · attention: H, I, K, L, S, T · 9/14 green · 22 fires today
+- 2027-01-02 02:53:29 · 🟡 warn · attention: H, I, K, L, T · 10/14 green · 28 fires today
 
 ## Routine Q
-- 2027-01-01 23:51:11 · 🟢 green · 0 auto-fixes · 0 alerts
 - 2027-01-02 00:51:12 · 🟢 green · 0 auto-fixes · 0 alerts
 - 2027-01-02 01:51:12 · 🟢 green · 0 auto-fixes · 0 alerts
+- 2027-01-02 02:51:12 · 🟢 green · 0 auto-fixes · 0 alerts
 
 ## Routine R
-- 2027-01-01 20:51:28 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 - 2027-01-01 22:51:38 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 - 2027-01-02 00:51:51 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
+- 2027-01-02 02:52:01 · 🟢 green · all 7 smoke checks passed · live widget OK · screenshots saved
 
 ## Routine S
-- 2027-01-02 01:52:58 · 🟡 warn · gh CLI not ready: Command '/opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100' timed out after 
-- 2027-01-02 02:03:28 · 🟡 warn · gh CLI not ready: Command '/opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100' timed out after 
-- 2027-01-02 02:13:58 · 🟡 warn · gh CLI not ready: Command '/opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100' timed out after
+- 2027-01-02 02:24:28 · 🟡 warn · gh CLI not ready: Command '/opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100' timed out after 
+- 2027-01-02 02:34:59 · 🟡 warn · gh CLI not ready: Command '/opt/homebrew/bin/gh issue list --repo KonyoDigital/d2r-bible-status --state open --json number,title --limit 100' timed out after 
+- 2027-01-02 02:45:00 · 🟢 green · polled issue #1 · processed 0 new comments · cursor (none)
